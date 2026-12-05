@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study together · Free Time Optimizer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body class="studypage">
+<main class="app">
+  <header class="top">
+    <a class="back" href="index.html">‹ Back</a>
+    <p class="brand">AIUB, Kuratoli</p>
+    <h1>Study together</h1>
+    <p class="sub">Post your free time. When a course and time match, you both see each other's details.</p>
+  </header>
+
+  <section class="panel">
+    <h2>What do you want to do?</h2>
+    <div class="seg" role="group" aria-label="Role">
+      <button type="button" id="rLearner" class="on" aria-pressed="true">I need help</button>
+      <button type="button" id="rTutor" aria-pressed="false">I can teach</button>
+    </div>
+
+    <div class="form" id="form">
+      <label>Full name<input id="name" autocomplete="name" placeholder="Your name"></label>
+      <label>Student ID<input id="sid" placeholder="e.g. 22-12345-1"></label>
+      <label>Email<input id="email" type="email" autocomplete="email" inputmode="email" placeholder="you@student.aiub.edu"></label>
+      <label>Course or subject<input id="subject" list="subs" placeholder="e.g. Calculus"></label>
+      <datalist id="subs"><option>Calculus</option><option>Physics</option><option>Programming</option><option>Data Structures</option><option>OOP</option><option>Discrete Mathematics</option><option>Database</option><option>English</option><option>Statistics</option><option>Digital Logic</option></datalist>
+      <label><span id="topicLabel">What do you need help with? (optional)</span><input id="topic" placeholder="e.g. Chapter 3 notes"></label>
+      <label>Date you are free<input id="date" type="date"></label>
+      <label>Start time<input id="start" type="time" value="14:00"></label>
+      <label>How long are you free (minutes)<input id="minutes" type="number" inputmode="numeric" min="5" max="300" value="30"></label>
+      <p class="err" id="err" role="alert" hidden></p>
+      <button type="button" id="submit" class="go">Post my request</button>
+    </div>
+  </section>
+
+  <section id="result" aria-live="polite"></section>
+
+  <section class="panel lookup">
+    <h2>Check my matches</h2>
+    <label>Email you used<input id="lookEmail" type="email" inputmode="email" placeholder="you@student.aiub.edu"></label>
+    <button type="button" id="look" class="go alt">Show my matches</button>
+    <div id="lookResult" aria-live="polite"></div>
+  </section>
+  <footer>A match needs the same course and at least 15 minutes of overlapping free time on the same day. Details are shown only to matched people.</footer>
+</main>
+<script src="study.js?v=4"></script>
+</body>
+</html>

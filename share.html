@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Share &amp; play · Free Time Optimizer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body class="sharepage">
+<main class="app">
+  <header class="top">
+    <a class="back" href="index.html">‹ Back</a>
+    <p class="brand">AIUB, Kuratoli</p>
+    <h1>Share &amp; play</h1>
+    <p class="sub">Got a board game or an idea and need people? Post it. Others tap the green button to join.</p>
+  </header>
+
+  <section class="panel">
+    <h2>Post something to share</h2>
+    <div class="form">
+      <label>What is it?<input id="title" placeholder="e.g. Ludo board game"></label>
+      <label>Details (optional)<input id="details" placeholder="e.g. Beginners welcome"></label>
+      <label>Where?<input id="place" placeholder="e.g. D building, 10th floor"></label>
+      <label>Date<input id="date" type="date"></label>
+      <label>Time<input id="time" type="time" value="15:00"></label>
+      <label>Players needed<input id="need" type="number" inputmode="numeric" min="1" max="20" value="3"></label>
+      <label>Your name<input id="name" autocomplete="name"></label>
+      <label>Your student ID<input id="sid" placeholder="e.g. 22-12345-1"></label>
+      <p class="err" id="err" role="alert" hidden></p>
+      <button type="button" id="post" class="go">Post it</button>
+    </div>
+  </section>
+
+  <h2 class="feedhead">Open posts</h2>
+  <section id="feed" aria-live="polite"></section>
+  <footer>Tap the green button, enter your student ID, and your ID appears under the post.</footer>
+</main>
+<script src="share.js?v=3"></script>
+</body>
+</html>

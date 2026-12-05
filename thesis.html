@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find thesis faculty · Free Time Optimizer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=6">
+</head>
+<body class="thesispage">
+<main class="app">
+  <header class="top">
+    <a class="back" href="index.html">‹ Back</a>
+    <p class="brand">AIUB, Kuratoli</p>
+    <h1>Find thesis faculty</h1>
+    <p class="sub">Type your thesis domain and see AIUB faculty who work in it.</p>
+  </header>
+
+  <section class="panel">
+    <h2>Your thesis domain</h2>
+    <label class="budget" for="q">Domain or topic
+      <input id="q" type="search" placeholder="e.g. Machine Learning, IoT, HCI" autocomplete="off" enterkeyhint="search">
+    </label>
+    <button type="button" id="find" class="go">Find faculty</button>
+    <a class="go alt linkbtn" href="https://www.aiub.edu/faculty-list/faculties" target="_blank" rel="noopener">Browse all AIUB faculty ↗</a>
+    <p class="sublabel">Popular domains</p>
+    <div class="chips wrap" id="dom"></div>
+  </section>
+
+  <section id="out" aria-live="polite"></section>
+  <footer>Source: AIUB Department of Computer Science research-interest list and faculty profiles. This is a partial list of the Faculty of Science and Technology. Check the <a href="https://www.aiub.edu/faculty-list/faculties" target="_blank" rel="noopener">AIUB faculty list</a> and the <a href="https://cs.aiub.edu/people/researches" target="_blank" rel="noopener">CS research-interest page</a> for the latest details.</footer>
+</main>
+<script src="thesis-data.js"></script>
+<script src="thesis.js?v=12"></script>
+</body>
+</html>

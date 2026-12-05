@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Time Optimizer · AIUB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<main class="app">
+  <header class="top">
+    <a class="back" href="index.html">‹ Back</a>
+    <p class="brand">AIUB, Kuratoli</p>
+    <h1>Free Time Optimizer</h1>
+    <p class="sub">Tell us your gap between classes. We show what fits.</p>
+  </header>
+
+  <section class="panel" aria-labelledby="t">
+    <h2 id="t">How much time do you have?</h2>
+    <div class="dial"><input id="time" type="number" inputmode="numeric" min="5" max="300" value="30" aria-label="Minutes"><span>minutes</span></div>
+    <input id="slider" type="range" min="5" max="180" step="5" value="30" aria-label="Minutes slider">
+    <div class="chips" id="quick">
+      <button type="button" data-m="20">20</button><button type="button" data-m="30">30</button>
+      <button type="button" data-m="60">60</button><button type="button" data-m="90">90</button>
+    </div>
+
+    <h2>Do you want to spend money?</h2>
+    <div class="seg" role="group" aria-label="Money">
+      <button type="button" id="noMoney" class="on" aria-pressed="true">Without money</button>
+      <button type="button" id="withMoney" aria-pressed="false">With money</button>
+    </div>
+    <label class="budget" id="budgetWrap" hidden>Budget (BDT)
+      <input id="budget" type="number" inputmode="numeric" min="0" step="50" value="200">
+    </label>
+    <button type="button" id="go" class="go">Find things to do</button>
+  </section>
+
+  <section id="results" aria-live="polite"></section>
+  <footer>Distances are approximate. Prices marked (est.) are not verified. Edit <code>data.json</code> to update.</footer>
+</main>
+<script src="data.js"></script>
+<script src="script.js?v=3"></script>
+</body>
+</html>
